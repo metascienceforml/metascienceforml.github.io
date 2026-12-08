@@ -86,7 +86,7 @@ Research into AI and Deep models / Machine Learning is growing rapidly, which pu
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         <a href="/assets/presentation/dtax-Meta4ML.pdf"> 
-            {% include figure.liquid loading="eager" path="assets/img/22Sept26-dtax.png" title="Jan van Gemert Pitch" class="img-fluid rounded z-depth-1" %}
+            {% include figure.liquid loading="eager" path="assets/img/22Sept26-dtax.png" title="David Tax" class="img-fluid rounded z-depth-1" %}
             <div class="caption">"Can LLMs review?</div>
         </a>
     </div>
