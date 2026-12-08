@@ -72,4 +72,9 @@ ninja.data = [{
           description: "22 Sept 2026, The fifth workshop on Metascience for Machine Learning.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_project.html";
+            },},{id: "projects-why-do-we-do-what-we-do-in-science-and-in-machine-learning",
+          title: 'Why do we do what we do in science, and in Machine Learning....',
+          description: "15 Dec 2026, The sixth workshop on Metascience for Machine Learning.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_project.html";
             },},];
